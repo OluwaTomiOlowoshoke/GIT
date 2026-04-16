@@ -1,0 +1,27 @@
+li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 20px;
+}
+.nav-links {
+    transition: 0.8 ease-in-out;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+}
+.nav-links a {
+    color:  #009688;
+}
+.nav-links a:hover {
+    opacity: 0.8;
+}
+p {
+    color: white
+}
